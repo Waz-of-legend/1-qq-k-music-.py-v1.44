@@ -1,0 +1,36 @@
+{
+    "id": "bebb400f-38ed-41ff-8e20-590e12185318",
+    "name": "테스트1",
+    "songs": [
+        {
+            "artist": "QWER",
+            "img_url": "https://cdnimg.melon.co.kr/cm2/album/images/114/54/681/11454681_20240328174504_500.jpg/melon/resize/120/quality/80/optimize",
+            "rank": 96,
+            "title": "고민중독"
+        },
+        {
+            "artist": "imase",
+            "img_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c2/49/87/c249873f-fa61-9d61-52aa-a7e1d780c8b3/22UMGIM81500.rgb.jpg/100x100bb.jpg",
+            "rank": 19,
+            "title": "NIGHT DANCER"
+        },
+        {
+            "artist": "요네즈 켄시",
+            "img_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/f9/f1/e0f9f1f3-a088-b28d-6760-a28accabc705/4547366775181.jpg/100x100bb.jpg",
+            "rank": 3,
+            "title": "IRIS OUT"
+        },
+        {
+            "artist": "YOASOBI",
+            "img_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fe/58/79/fe58795c-1628-230a-9ffe-300c04b6627c/194491717186.jpg/100x100bb.jpg",
+            "rank": 18,
+            "title": "夜に駆ける"
+        },
+        {
+            "artist": "Takahashi Yoko",
+            "img_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/36/1c/d6/361cd6c6-47cc-2d8d-f5dc-78334cb4d9cb/191953115412.jpg/100x100bb.jpg",
+            "rank": 1,
+            "title": "잔혹한 천사의 테제"
+        }
+    ]
+}

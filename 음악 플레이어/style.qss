@@ -1,0 +1,125 @@
+/* 메인 윈도우 배경 */
+QMainWindow {
+    background-color: #121212;
+}
+
+/* 사이드바 */
+#sidebar {
+    background-color: #0d0d0d;
+    border-right: 1px solid #222222;
+}
+
+#sidebarBtn {
+    background-color: transparent;
+    border: none;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+#sidebarBtn:hover {
+    background-color: #2a2a2a;
+}
+
+#sidebarBtn:pressed {
+    background-color: #1f1f1f;
+}
+
+/* 리스트 컨테이너 (중간 영역) */
+#leftFrame {
+    background-color: #1e1e1e;
+    border-right: 1px solid #333333;
+}
+
+/* 오른쪽 플레이어 영역 */
+#rightFrame {
+    background-color: #121212;
+}
+
+/* 타이틀 라벨 */
+#titleLabel {
+    color: #ffffff;
+    font-size: 28px; /* 폰트가 귀여워서 조금 키움 */
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* 검색창 */
+#searchInput {
+    background-color: #2c2c2c;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    padding: 12px;
+    color: #ffffff;
+    font-size: 16px;
+    selection-background-color: #555555;
+}
+
+#searchInput:focus {
+    border: 1px solid #555555;
+    background-color: #333333;
+}
+
+/* 검색 버튼 */
+#searchBtn {
+    background-color: #00d26a;
+    border-radius: 8px;
+    border: none;
+}
+
+#searchBtn:hover {
+    background-color: #00b35a;
+}
+
+#searchBtn:pressed {
+    background-color: #00944a;
+}
+
+/* 리스트 위젯 */
+QListWidget {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    margin-top: 10px;
+}
+
+QListWidget::item {
+    color: transparent; /* 커스텀 위젯을 쓰므로 기본 텍스트 숨김 */
+    padding: 0px;
+    border-bottom: 1px solid #282828;
+    background-color: transparent;
+}
+
+QListWidget::item:hover {
+    background-color: #2a2a2a;
+}
+
+QListWidget::item:selected {
+    background-color: #333333;
+    border: none;
+    border-radius: 8px;
+}
+
+/* 스크롤바 */
+QScrollBar:vertical {
+    border: none;
+    background: #1e1e1e;
+    width: 6px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #444444;
+    min-height: 30px;
+    border-radius: 3px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+/* 플레이어 텍스트 */
+#placeholderLabel {
+    color: #666666;
+    font-size: 20px;
+    font-weight: 500;
+}
